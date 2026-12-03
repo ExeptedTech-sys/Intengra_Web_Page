@@ -1,0 +1,50 @@
+INTENGRA · RED IMPACT V5 · PAQUETE ANDROID / GITHUB
+
+Incluye todos los archivos en la raíz del ZIP. No hay carpetas internas.
+Dominio previsto: https://intengra.lat/
+Teléfono de contacto: +52 56 3587 6171
+
+1. SUBIR DESDE ANDROID
+- Descarga y extrae INTENGRA-RED-IMPACT-V5-ANDROID.zip.
+- Abre el repositorio GitHub desde Chrome y activa “Sitio para computadora”.
+- Add file > Upload files. Selecciona todos los archivos extraídos y confirma Commit changes.
+- Reemplaza los archivos del sitio INTENGRA con los de V5. No borres archivos ajenos al proyecto ni la configuración DNS.
+- No subas el ZIP como único archivo. Los 17 archivos deben quedar directamente en la raíz.
+
+2. ALOJAMIENTO COMERCIAL
+- Conserva GitHub como repositorio y publica mediante Cloudflare Pages.
+- Importa el repositorio: rama main, framework None, comando de compilación vacío, directorio de salida .
+- En Pages > Custom domains agrega intengra.lat y sigue los registros DNS que Cloudflare asigne.
+- En GoDaddy cambia nameservers solo si Cloudflare te lo solicita. Antes verifica y conserva MX, SPF, DKIM, DMARC y DNSSEC. Nunca inventes IPs o nameservers.
+
+3. SEO: IMPORTANTE ANTES DE INDEXAR
+- El HTML mantiene <meta name="robots" content="noindex,follow"> porque el aviso legal aún tiene datos pendientes (razón social, domicilio, canal ARCO y detalles reales del tratamiento). Mientras exista noindex, Google no mostrará esta página en resultados.
+- Completa y valida primero la información legal, cobertura, horarios y tarifas reales. Después, en index.html cambia noindex,follow por index,follow y publica otra vez.
+- Solo entonces verifica https://intengra.lat/ en Google Search Console, inspecciona la URL y envía https://intengra.lat/sitemap.xml. Google decide cuándo rastrear e indexar; no hay garantía de posición.
+- El marcado Organization y Service evita inventar domicilio u horarios. No se incluye LocalBusiness porque faltan una dirección física real y otros datos. Google exige address para elegibilidad de resultados enriquecidos LocalBusiness. Añádelo solo con datos verdaderos y validados.
+
+4. SEO LOCAL Y GOOGLE BUSINESS PROFILE
+- Reclama/verifica la ficha oficial de INTENGRA. Usa el nombre real de la empresa, teléfono +52 56 3587 6171, web https://intengra.lat/ y categoría que describa fielmente el servicio.
+- Define únicamente las zonas donde INTENGRA realmente puede prestar servicios. No agregues colonias/alcaldías donde no opera ni uses una dirección ficticia.
+- Sube fotos reales y actuales de las unidades. Mantén nombre, teléfono y web consistentes en todos los perfiles oficiales.
+- Pide reseñas auténticas a clientes reales sin ofrecer incentivos ni comprarlas. Responde con cuidado y nunca publiques datos de pacientes.
+- No crees páginas casi idénticas por cada alcaldía ni repitas bloques de palabras clave. Añade páginas locales solo si ofrecen información propia, útil y comprobable.
+
+5. FUNCIONES CONSERVADAS Y MEJORAS
+- Llamadas, WhatsApp, cotizador, ubicación voluntaria, preparación de llamada, consentimiento de medición, avisos legales, términos, seguridad y crédito ExeptedTech.
+- V5 añade contenido local útil para búsquedas “ambulancia particular en CDMX”, “ambulancia rápida” y “ambulancia cerca de mí”, galería ampliable, animaciones de entrada, retorno al inicio y efectos de sirena visuales suaves.
+- Las animaciones respetan prefers-reduced-motion. No hay audio de sirena ni rastreo GPS automático.
+- No se promete disponibilidad ni tiempo de llegada; el operador debe confirmar cada solicitud.
+
+6. PRUEBAS ANTES DE INVERTIR EN ADS
+- Prueba llamada, WhatsApp, formulario, intercambio origen/destino, ubicación, avisos y menú en Android y iPhone físicos.
+- Comprueba HTTPS, versión canónica del dominio, Search Console y sitemap.
+- Configura conversiones reales de llamada/WhatsApp en Google Ads solo con el ID y etiquetas de la cuenta. No uses ubicación, datos de ruta ni datos clínicos como eventos publicitarios.
+- Comprueba que los horarios, cobertura, tarifas y disponibilidad anunciados coincidan con la operación real.
+
+7. ARCHIVOS
+- index.html, style.css, app.js, enhancements.js, config.js
+- ambulancia-cdmx.webp, ambulancia-garaje.webp, logo-intengra.webp
+- favicon.png, apple-touch-icon.png, icon.svg
+- robots.txt, sitemap.xml, _headers, .nojekyll
+- LEEME-ANDROID-INTENGRA.txt, SEO-GOOGLE-CDMX.txt

@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-# Añadir Sitemap: https://DOMINIO/sitemap.xml tras validar publicación.
+Sitemap: https://intengra.lat/sitemap.xml

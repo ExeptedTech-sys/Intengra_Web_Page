@@ -1,6 +1,6 @@
 /* Solo datos PUBLICOS. No colocar claves privadas, credenciales ni datos de pacientes. */
 window.INTENGRA = {
-  domain: '', // https://dominio-real.mx (actualizar tambien HTML y sitemap)
+  domain: 'https://intengra.lat/', // dominio configurado; validar HTTPS al publicar
   coverage: '', // cobertura REAL confirmada
   legalName: '', legalAddress: '', arcoContact: '', legalExtra: '', legalApproved: false,
   // Tarifas finales con impuestos incluidos, aprobadas por el responsable y revisadas conforme a topes locales.

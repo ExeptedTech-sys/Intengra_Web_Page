@@ -1,0 +1,57 @@
+INTENGRA · PLAN DE SEO LOCAL PARA CDMX
+
+OBJETIVO
+Captar búsquedas con intención de solicitar una ambulancia particular y cotizar traslados médicos, especialmente en Ciudad de México.
+
+CONSULTAS QUE LA PÁGINA ABORDA DE FORMA NATURAL
+- ambulancias particulares en CDMX
+- ambulancia CDMX
+- ambulancia rápida en CDMX
+- ambulancia cerca de mí
+- ambulancia particular
+- traslados médicos particulares
+- traslado de pacientes entre hospitales
+- ambulancia para traslado foráneo
+
+No repetir frases de forma artificial. Google considera el keyword stuffing y las páginas puerta (doorway pages) prácticas de spam. Las páginas por alcaldía solo deben crearse si aportan información distinta y comprobable para usuarios reales.
+
+SEO TÉCNICO IMPLEMENTADO EN V5
+- title y meta description con intención de búsqueda local.
+- Un H1 principal y jerarquía de H2/H3.
+- Canonical https://intengra.lat/.
+- Open Graph y Twitter metadata.
+- Imágenes WebP con texto alternativo descriptivo, dimensiones y carga diferida en galería.
+- JSON-LD Organization, WebSite y Service.
+- robots.txt y sitemap.xml.
+- Contenido local de utilidad, FAQs de “ambulancia rápida” y “ambulancia cerca de mí”.
+- Diseño responsive y mejoras de experiencia/performance sin fuentes ni bibliotecas externas.
+- Animaciones con alternativa para prefers-reduced-motion.
+
+NOINDEX ACTUAL
+La página conserva noindex,follow porque el aviso legal incluye campos por confirmar. Mientras no se quite esa etiqueta, la página no será elegible para aparecer en Google. Completa primero razón social, domicilio del responsable, canal ARCO, coberturas y datos reales. Valida legalmente y después cambia en index.html el valor noindex,follow a index,follow.
+
+GOOGLE BUSINESS PROFILE
+1. Reclama y verifica la ficha oficial de INTENGRA.
+2. Usa el nombre comercial real, teléfono correcto y dominio oficial.
+3. Selecciona una categoría principal que describa el servicio real y categorías adicionales solo si corresponden.
+4. Configura solo las áreas geográficas realmente atendidas. Si la empresa no recibe clientes en una oficina, no publiques una dirección ficticia como local abierto al público.
+5. Añade fotos reales de las unidades y mantén los datos consistentes.
+6. Solicita reseñas genuinas a clientes reales; no las compres ni ofrezcas incentivos. No compartas información de pacientes al responder.
+7. Actualiza horarios y disponibilidad únicamente si son reales. No anuncies 24/7 si no está confirmado.
+
+SEARCH CONSOLE
+1. Añade y verifica intengra.lat como propiedad de dominio.
+2. Después de retirar noindex y publicar la información legal completa, usa Inspección de URLs para revisar https://intengra.lat/.
+3. Envía https://intengra.lat/sitemap.xml.
+4. Revisa cobertura, experiencia, Core Web Vitals y consultas de búsqueda con regularidad.
+5. No solicites indexación repetidamente ni esperes posiciones inmediatas. Google determina el rastreo, indexación y ranking.
+
+DATOS QUE FALTAN PARA SEO LOCAL COMPLETO
+- Razón social y domicilio real del responsable (no inventar ni publicar un domicilio particular sin consentimiento).
+- Dirección operativa real si corresponde y configuración correcta de negocio de área de servicio.
+- Cobertura confirmada por alcaldías/municipios, horarios reales y servicios efectivamente prestados.
+- ID de Google Ads y etiquetas de conversión reales si se usarán campañas.
+- Ficha Google Business Profile verificada.
+
+NOTA
+Ningún archivo ni técnica garantiza el primer lugar. Google indica que los resultados locales dependen principalmente de relevancia, distancia y prominencia. La web mejora relevancia y experiencia; la distancia y la reputación dependen también de la operación y presencia local real.

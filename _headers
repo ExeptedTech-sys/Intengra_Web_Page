@@ -4,13 +4,19 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(self), camera=(), microphone=(), payment=()
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net; style-src 'self'; img-src 'self' data: https://www.google.com https://www.google.com.mx https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://www.google.com https://www.google.com.mx https://www.googleadservices.com https://googleads.g.doubleclick.net https://www.googletagmanager.com https://region1.google-analytics.com https://www.google-analytics.com; frame-src https://www.google.com https://td.doubleclick.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
-/atencion.webp
-  Cache-Control: public, max-age=604800
-/equipo.webp
-  Cache-Control: public, max-age=604800
-/hero.webp
-  Cache-Control: public, max-age=604800
-/traslado.webp
-  Cache-Control: public, max-age=604800
 /icon.svg
+  Cache-Control: public, max-age=604800
+
+/ambulancia-cdmx.webp
+  Cache-Control: public, max-age=604800
+/ambulancia-garaje.webp
+  Cache-Control: public, max-age=604800
+/logo-intengra.webp
+  Cache-Control: public, max-age=604800
+/favicon.png
+  Cache-Control: public, max-age=604800
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+
+/enhancements.js
   Cache-Control: public, max-age=604800
