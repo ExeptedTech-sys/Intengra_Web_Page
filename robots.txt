@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Añadir Sitemap: https://DOMINIO/sitemap.xml tras validar publicación.
