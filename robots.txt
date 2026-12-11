@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://ambulanciasmedicalmarc.lat/sitemap.xml
+Sitemap: https://intengra.lat/sitemap.xml
